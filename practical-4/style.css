@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#heading {
+  color: purple;
+}
+
+p {
+  color: #333333;
+  padding: 8px;
+}
